@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Voting Results</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script type="module" src="./results.js" defer></script>
+  <script type="module" src="./firebase-init.js"></script>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f4f8fc;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      color: #222;
+    }
+
+    header {
+      padding: 20px;
+      background-color: #1976d2;
+      color: #fff;
+      text-align: center;
+    }
+
+    main {
+      flex: 1;
+      padding: 20px;
+    }
+
+    #barChart {
+      max-width: 100%;
+      height: 400px;
+    }
+
+    button#download-btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #1976d2;
+      border: none;
+      color: #fff;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    button#download-btn:hover {
+      background-color: #145ca1;
+    }
+
+    footer {
+      background-color: #0288d1;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Live Voting Results</h1>
+    <p>Only visible to authorized users</p>
+  </header>
+
+  <main>
+    <canvas id="barChart"></canvas>
+    <button id="download-btn">Download Results (CSV)</button>
+  </main>
+
+  <footer>
+    Built by Kofi Mantey & Asare Ebenezer — All rights reserved.
+  </footer>
+</body>
+</html>
